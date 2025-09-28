@@ -1,0 +1,82 @@
+/* Layout */
+.video-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 20px;
+  /* Optional global background for the entire grid */
+  background: #eef2f5;
+  border-radius: 12px;
+}
+
+/* Each video card */
+.cultural-video {
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
+  /* Slight inner glow to emphasize card face (optional) */
+  border: 1px solid #e5e5e5;
+  transition: transform 0.2s ease;
+}
+.cultural-video:hover {
+  transform: translateY(-2px);
+}
+
+/* Video element sizing */
+video {
+  width: 100%;
+  border-radius: 8px;
+  display: block;
+}
+
+/* Controls area */
+.video-controls {
+  margin-top: 12px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+/* Buttons - base style with hover */
+.play-btn,
+.pause-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: transform 0.15s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+  outline: none;
+  /* Improve accessibility on focus */
+}
+.play-btn:focus,
+.pause-btn:focus {
+  outline: 2px solid #1e88e5;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 3px rgba(30, 136, 229, 0.25);
+}
+
+/* Button colors */
+.play-btn {
+  background: #4caf50;
+  color: white;
+}
+.pause-btn {
+  background: #f44336;
+  color: white;
+}
+
+/* Hover states to satisfy "hover" requirement */
+.play-btn:hover {
+  background: #43a047; /* slightly darker green */
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(76, 175, 80, 0.25);
+}
+.pause-btn:hover {
+  background: #e0362f; /* slightly darker red */
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(244, 67, 54, 0.25);
+}
